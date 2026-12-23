@@ -1,0 +1,1038 @@
+isolate,genome_id,biosample,antibiotic,mic_mg_L,interpretation,testing_standard,collection_year,host,isolation_source
+A1,562.182528,SAMN46813817,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,ampicillin/sulbactam,4/2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,ciprofloxacin,0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,nalidixic acid,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,streptomycin,16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A1,562.182528,SAMN46813817,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,ciprofloxacin,<=0.015,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,colistin,4,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,nalidixic acid,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,streptomycin,8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A4,562.182463,SAMN46813818,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,ciprofloxacin,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,colistin,1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,nalidixic acid,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,streptomycin,8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A6,562.182531,SAMN46813819,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A7,562.182527,SAMN46813820,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,ciprofloxacin,0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,nalidixic acid,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,sulfamethoxazole/trimethoprim,1/19,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A8,562.182440,SAMN46813821,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,azithromycin,32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,colistin,1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,sulfamethoxazole/trimethoprim,2/38,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,tetracycline,<=1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A9,562.182529,SAMN46813822,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+A15,562.182462,SAMN46813823,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B,562.182530,SAMN46813824,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,ampicillin,4,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,azithromycin,8,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,chloramphenicol,16,I,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,ciprofloxacin,>2,R,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,colistin,1,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,streptomycin,16,R,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,slurry
+B,562.182530,SAMN46813824,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B2,562.183933,SAMN46813825,amikacin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,ampicillin,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,ampicillin/sulbactam,32/16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,azithromycin,<=2,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,cefotaxime,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,ceftazidime,0.5,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,chloramphenicol,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,ciprofloxacin,1,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,colistin,0.5,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,ertapenem,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,meropenem,<=0.125,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,nalidixic acid,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,streptomycin,32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,sulfamethoxazole/trimethoprim,8/152,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,tetracycline,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B2,562.183933,SAMN46813825,tigecycline,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,amikacin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,ampicillin,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,azithromycin,<=2,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,cefotaxime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,ceftazidime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,chloramphenicol,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,ciprofloxacin,>2,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,colistin,2,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,ertapenem,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,meropenem,<=0.125,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,nalidixic acid,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,streptomycin,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,tetracycline,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B5,562.183936,SAMN46813826,tigecycline,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B7,562.182524,SAMN46813827,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,ciprofloxacin,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,colistin,4,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,nalidixic acid,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B7,562.182524,SAMN46813827,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,ciprofloxacin,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,colistin,4,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,nalidixic acid,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B8,562.182460,SAMN46813828,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,ciprofloxacin,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,nalidixic acid,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B10,562.182525,SAMN46813829,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B11,562.183932,SAMN46813830,amikacin,8,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,ampicillin,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,azithromycin,<=2,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,cefotaxime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,ceftazidime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,chloramphenicol,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,ciprofloxacin,1,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,colistin,4,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,ertapenem,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,meropenem,<=0.125,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,nalidixic acid,16,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,streptomycin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,tetracycline,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+B11,562.183932,SAMN46813830,tigecycline,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+B12,562.182522,SAMN46813831,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,colistin,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,sulfamethoxazole/trimethoprim,4/76,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B12,562.182522,SAMN46813831,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B22,562.182520,SAMN46813832,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,ampicillin,>32,R,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,azithromycin,>=2,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,chloramphenicol,<=4,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,ciprofloxacin,1,R,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,colistin,1,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,nalidixic acid,16,I,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,streptomycin,<=4,S,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,water
+B22,562.182520,SAMN46813832,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,water
+B33,562.182523,SAMN46813833,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,ampicillin,<=2,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,azithromycin,16,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,chloramphenicol,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,ciprofloxacin,0.125,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,colistin,1,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,streptomycin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,tetracycline,<=1,S,CLSI M100-33rd,2024,not reported,slurry
+B33,562.182523,SAMN46813833,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+B34,562.182442,SAMN46813834,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,azithromycin,16,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,cefotaxime,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,ceftazidime,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,colistin,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+B34,562.182442,SAMN46813834,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C1,562.184502,SAMN46813835,amikacin,<=4,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,ampicillin,>32,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,ampicillin/sulbactam,8/4,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,azithromycin,16,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,cefotaxime,>16,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,ceftazidime,8,I,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,chloramphenicol,>32,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,ciprofloxacin,0.5,I,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,colistin,1,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,ertapenem,<=0.25,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,meropenem,<=0.125,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,nalidixic acid,>32,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,streptomycin,>32,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,tetracycline,>16,R,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C1,562.184502,SAMN46813835,tigecycline,<=0.25,S,CLSI M100-33rd,2023,not reported,Raw wastewater influent sample from the Panama City Wastewater Treatment Plant
+C2,562.182438,SAMN46813836,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C2,562.182438,SAMN46813836,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,amikacin,>64,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,ampicillin/sulbactam,32/16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,azithromycin,16,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,chloramphenicol,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,colistin,4,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C5,562.182439,SAMN46813837,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,azithromycin,16,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,sulfamethoxazole/trimethoprim,4/76,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C7,562.182521,SAMN46813838,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,azithromycin,32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,colistin,1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,sulfamethoxazole/trimethoprim,0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+C12,562.182457,SAMN46813839,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+C16,562.182437,SAMN46813840,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,ampicillin,<=2,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,azithromycin,32,R,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,chloramphenicol,16,I,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,ciprofloxacin,>2,R,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,colistin,1,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,streptomycin,8,I,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,slurry
+C16,562.182437,SAMN46813840,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,ampicillin,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,ampicillin/sulbactam,8/4,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,azithromycin,<=2,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,chloramphenicol,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,ciprofloxacin,0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,colistin,0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,nalidixic acid,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,streptomycin,8,I,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,sulfamethoxazole/trimethoprim,8/152,R,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,slurry
+C17,562.182458,SAMN46813841,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,amikacin,16,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,ampicillin,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,azithromycin,32,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,cefotaxime,>16,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,ceftazidime,4,S,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,chloramphenicol,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,ciprofloxacin,2,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,colistin,4,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,streptomycin,32,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,slurry
+C18,562.182456,SAMN46813842,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,ampicillin,4,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,azithromycin,16,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,chloramphenicol,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,ciprofloxacin,>2,R,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,colistin,2,I,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,streptomycin,>32,R,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,sulfamethoxazole/trimethoprim,8/152,R,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,slurry
+C21,562.182455,SAMN46813843,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+CD44,562.182464,SAMN46813814,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,ampicillin/sulbactam,8/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,ciprofloxacin,0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,nalidixic acid,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD44,562.182464,SAMN46813814,tigecycline,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+CD45,562.184212,SAMN46815084,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,ampicillin,>32,R,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,ampicillin/sulbactam,8/4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,azithromycin,<=2,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,cefotaxime,>16,R,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,ceftazidime,16,R,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,chloramphenicol,<=4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,ciprofloxacin,>2,R,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,colistin,4,R,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,streptomycin,8,I,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,tetracycline,<=1,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD45,562.184212,SAMN46815084,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+CD47,562.182532,SAMN46813815,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,ampicillin/sulbactam,8/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,azithromycin,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,cefotaxime,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,ceftazidime,8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,chloramphenicol,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,tetracycline,<=1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD47,562.182532,SAMN46813815,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+CD55,562.182443,SAMN46813816,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,cefotaxime,>16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,ceftazidime,16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,colistin,2,I,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,tetracycline,<=1,S,CLSI M100-33rd,2024,Rabbit,nose swab
+CD55,562.182443,SAMN46813816,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+D,562.182519,SAMN46813844,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,ampicillin,>32,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,ampicillin/sulbactam,32/16,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,azithromycin,64,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,chloramphenicol,>32,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,ciprofloxacin,0.125,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,colistin,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,nalidixic acid,32,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,streptomycin,16,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,slurry
+D,562.182519,SAMN46813844,tigecycline,<=0.25,S,CLSI M100-33rd,2024,not reported,slurry
+D13,562.182518,SAMN46813845,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,ampicillin/sulbactam,32/16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,azithromycin,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,ciprofloxacin,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,streptomycin,16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,tetracycline,2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D13,562.182518,SAMN46813845,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,azithromycin,32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,sulfamethoxazole/trimethoprim,8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D14,562.182454,SAMN46813846,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,chloramphenicol,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,ciprofloxacin,<=0.015,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,colistin,1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,nalidixic acid,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,sulfamethoxazole/trimethoprim,8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,tetracycline,<=1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D15,562.182453,SAMN46813847,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,ampicillin/sulbactam,4/2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,ciprofloxacin,2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,colistin,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,sulfamethoxazole/trimethoprim,4/76,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D16,562.182517,SAMN46813848,tigecycline,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,chloramphenicol,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,ciprofloxacin,2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,sulfamethoxazole/trimethoprim,0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D17,562.182452,SAMN46813849,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D18,562.183885,SAMN46813850,amikacin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,ampicillin,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,azithromycin,16,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,cefotaxime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,ceftazidime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,chloramphenicol,8,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,ciprofloxacin,2,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,colistin,0.5,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,ertapenem,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,meropenem,<=0.125,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,nalidixic acid,16,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,streptomycin,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,tetracycline,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D18,562.183885,SAMN46813850,tigecycline,0.5,I,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,amikacin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,ampicillin,4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,azithromycin,<=2,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,cefotaxime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,ceftazidime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,chloramphenicol,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,ciprofloxacin,>2,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,colistin,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,ertapenem,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,meropenem,<=0.125,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,nalidixic acid,>32,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,streptomycin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,tetracycline,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D20,562.183883,SAMN46813851,tigecycline,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D21,562.182449,SAMN46813852,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,ampicillin/sulbactam,4/2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,tetracycline,<=1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D21,562.182449,SAMN46813852,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,chloramphenicol,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D23,562.182516,SAMN46813853,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D24,562.183880,SAMN46813854,amikacin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,ampicillin,4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,azithromycin,<=2,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,cefotaxime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,ceftazidime,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,chloramphenicol,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,ciprofloxacin,<=0.015,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,colistin,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,ertapenem,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,meropenem,<=0.125,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,nalidixic acid,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,streptomycin,<=4,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,tetracycline,>16,R,CLSI M100-33rd,2023,Homo sapiens,not reported
+D24,562.183880,SAMN46813854,tigecycline,<=0.25,S,CLSI M100-33rd,2023,Homo sapiens,not reported
+D26,562.182450,SAMN46813855,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,chloramphenicol,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,ciprofloxacin,2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,sulfamethoxazole/trimethoprim,1/19,S,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+D26,562.182450,SAMN46813855,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,azithromycin,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,ceftazidime,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,colistin,4,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB1,562.182471,SAMN46813798,tigecycline,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB2,562.184211,SAMN46814670,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,ampicillin,>32,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,azithromycin,8,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,chloramphenicol,>32,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,ciprofloxacin,>2,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,colistin,4,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,streptomycin,<=4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB2,562.184211,SAMN46814670,tigecycline,1,R,CLSI M100-33rd,2024,not reported,rabbit farm
+JB3,562.182447,SAMN46813799,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,azithromycin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,colistin,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,streptomycin,16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,tetracycline,1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+JB3,562.182447,SAMN46813799,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,ampicillin,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,ampicillin/sulbactam,4/2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,azithromycin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,ciprofloxacin,1,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,colistin,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,tetracycline,2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX11,562.182445,SAMN46813800,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,amikacin,8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,ampicillin/sulbactam,8/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,azithromycin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,colistin,4,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,streptomycin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX13,562.182472,SAMN46813801,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,ampicillin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,chloramphenicol,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,ciprofloxacin,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,colistin,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,streptomycin,32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX15,562.182446,SAMN46813802,tigecycline,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,chloramphenicol,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,colistin,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,sulfamethoxazole/trimethoprim,1/19,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX16,562.182470,SAMN46813803,tigecycline,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,ampicillin,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,ampicillin/sulbactam,4/2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,azithromycin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,ceftazidime,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,chloramphenicol,32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,ciprofloxacin,2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,colistin,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,streptomycin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX18,562.182448,SAMN46813804,tigecycline,0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX19,562.182535,SAMN46813805,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,azithromycin,8,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,colistin,2,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,streptomycin,8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,tetracycline,<=1,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX19,562.182535,SAMN46813805,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX24,562.184209,SAMN46815208,amikacin,<=4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,ampicillin,<=2,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,azithromycin,<=2,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,chloramphenicol,<=4,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,ciprofloxacin,0.125,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,colistin,2,I,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,ertapenem,<=0.25,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,meropenem,<=0.125,S,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,nalidixic acid,>32,R,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,streptomycin,8,I,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,tetracycline,>16,R,CLSI M100-33rd,2024,not reported,rabbit farm
+RX24,562.184209,SAMN46815208,tigecycline,0.5,I,CLSI M100-33rd,2024,not reported,rabbit farm
+RX28,562.182468,SAMN46813806,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,azithromycin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,ceftazidime/avibactam,0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,chloramphenicol,8,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,colistin,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,tetracycline,2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX28,562.182468,SAMN46813806,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,chloramphenicol,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,colistin,0.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX38,562.182469,SAMN46813807,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,ampicillin,4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,ampicillin/sulbactam,<=2/1,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,chloramphenicol,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,ciprofloxacin,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,colistin,2,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,nalidixic acid,16,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,sulfamethoxazole/trimethoprim,<=0.5/9.5,S,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,anal swab
+RX39,562.182467,SAMN46813808,tigecycline,0.5,I,CLSI M100-33rd,2024,Rabbit,anal swab
+RX41,562.233997,SAMN46813809,amikacin,8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,ampicillin,8,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,ampicillin/sulbactam,4/2,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,chloramphenicol,32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,colistin,2,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,sulfamethoxazole/trimethoprim,8/152,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX41,562.233997,SAMN46813809,tigecycline,0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,azithromycin,4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,ceftazidime/avibactam,0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,chloramphenicol,32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,colistin,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX42,562.182465,SAMN46813810,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,chloramphenicol,16,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,colistin,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX49,562.182534,SAMN46813811,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,chloramphenicol,16,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,colistin,1,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX50,562.182444,SAMN46813812,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,amikacin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,ampicillin,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,ampicillin/sulbactam,16/8,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,azithromycin,<=2,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,cefotaxime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,ceftazidime,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,ceftazidime/avibactam,<=0.25/4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,chloramphenicol,16,I,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,ciprofloxacin,>2,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,colistin,1,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,ertapenem,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,meropenem,<=0.125,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,nalidixic acid,>32,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,streptomycin,<=4,S,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,sulfamethoxazole/trimethoprim,>8/152,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,tetracycline,>16,R,CLSI M100-33rd,2024,Rabbit,nose swab
+RX51,562.182533,SAMN46813813,tigecycline,<=0.25,S,CLSI M100-33rd,2024,Rabbit,nose swab

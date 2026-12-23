@@ -1,0 +1,18 @@
+"antibiotic","n_tested","S","I","R","percent_S","percent_I","percent_R"
+"tetracycline",61,12,0,49,19.7,0,80.3
+"ciprofloxacin",61,10,3,48,16.4,4.9,78.7
+"nalidixic acid",61,8,7,46,13.1,11.5,75.4
+"sulfamethoxazole/trimethoprim",61,19,0,42,31.1,0,68.9
+"ampicillin",61,27,0,34,44.3,0,55.7
+"chloramphenicol",61,27,8,26,44.3,13.1,42.6
+"streptomycin",61,32,7,22,52.5,11.5,36.1
+"colistin",61,29,22,10,47.5,36.1,16.4
+"cefotaxime",61,54,0,7,88.5,0,11.5
+"azithromycin",61,55,0,6,90.2,0,9.8
+"ampicillin/sulbactam",61,35,22,4,57.4,36.1,6.6
+"ceftazidime",61,56,2,3,91.8,3.3,4.9
+"tigecycline",61,52,7,2,85.2,11.5,3.3
+"amikacin",61,56,3,2,91.8,4.9,3.3
+"ceftazidime/avibactam",61,61,0,0,100,0,0
+"ertapenem",61,61,0,0,100,0,0
+"meropenem",61,61,0,0,100,0,0

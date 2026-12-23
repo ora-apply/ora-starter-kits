@@ -1,0 +1,40 @@
+test,feature,outcome,seconds
+tests/test_booking.py::test_create_booking_returns_201,Booking,passed,0.001
+tests/test_booking.py::test_created_booking_can_be_read_back,Booking,passed,0.003
+tests/test_booking.py::test_same_villa_same_dates_is_rejected_with_409,Booking,passed,0.002
+tests/test_booking.py::test_missing_field_returns_400[villa_id],Booking,passed,0.001
+tests/test_booking.py::test_missing_field_returns_400[check_in],Booking,passed,0.001
+tests/test_booking.py::test_missing_field_returns_400[check_out],Booking,passed,0.001
+tests/test_booking.py::test_missing_field_returns_400[guests],Booking,passed,0.001
+tests/test_booking.py::test_checkout_before_checkin_returns_400,Booking,passed,0.001
+tests/test_booking.py::test_bad_date_format_returns_400,Booking,passed,0.001
+tests/test_booking.py::test_too_many_guests_returns_400,Booking,passed,0.001
+tests/test_booking.py::test_booking_unknown_villa_returns_404,Booking,passed,0.001
+tests/test_booking.py::test_unknown_booking_returns_404,Booking,passed,0.001
+tests/test_external_jsonplaceholder.py::test_get_post,External,passed,0.098
+tests/test_external_jsonplaceholder.py::test_list_posts,External,passed,0.104
+tests/test_external_jsonplaceholder.py::test_filter_comments_by_post,External,passed,0.099
+tests/test_external_jsonplaceholder.py::test_missing_post_returns_404,External,passed,0.13
+tests/test_external_jsonplaceholder.py::test_create_post_returns_201,External,passed,0.15
+tests/test_login.py::test_login_with_valid_credentials,Login,passed,0.001
+tests/test_login.py::test_login_with_wrong_password,Login,passed,0.001
+tests/test_login.py::test_login_with_missing_fields[payload0],Login,passed,0.001
+tests/test_login.py::test_login_with_missing_fields[payload1],Login,passed,0.001
+tests/test_login.py::test_login_with_missing_fields[payload2],Login,passed,0.001
+tests/test_search.py::test_list_all_villas,Search,passed,0.001
+tests/test_search.py::test_filter_by_city,Search,passed,0.001
+tests/test_search.py::test_city_filter_is_case_insensitive,Search,passed,0.002
+tests/test_search.py::test_unknown_city_returns_empty_list,Search,passed,0.001
+tests/test_search.py::test_filter_by_guests,Search,passed,0.001
+tests/test_search.py::test_filter_by_max_price,Search,passed,0.001
+tests/test_search.py::test_combined_filters,Search,passed,0.001
+tests/test_search.py::test_invalid_filters_return_400[params0-guests must be a whole number],Search,passed,0.001
+tests/test_search.py::test_invalid_filters_return_400[params1-guests must be at least 1],Search,passed,0.001
+tests/test_search.py::test_invalid_filters_return_400[params2-max_price must be a number],Search,passed,0.001
+tests/test_smoke.py::test_health_returns_ok,Smoke,passed,0.001
+tests/test_smoke.py::test_responses_are_json,Smoke,passed,0.001
+tests/test_smoke.py::test_unknown_endpoint_returns_404,Smoke,passed,0.001
+tests/test_villa_details.py::test_get_existing_villa,Villa,passed,0.001
+tests/test_villa_details.py::test_villa_has_all_required_fields,Villa,passed,0.001
+tests/test_villa_details.py::test_villa_rating_is_between_0_and_5,Villa,passed,0.005
+tests/test_villa_details.py::test_unknown_villa_returns_404,Villa,passed,0.001
