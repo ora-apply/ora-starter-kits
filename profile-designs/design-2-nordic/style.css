@@ -34,9 +34,22 @@ body {
   margin: 0 auto;
   padding: 88px 40px 80px;
   display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: end;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
   gap: 32px;
+}
+
+/* Crisp softly-rounded square portrait inside the ice-slate band */
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 14px;
+  object-fit: cover;
+  object-position: center top;
+  background: #DCE6F0; /* soft blue-grey tint, visible until photo.jpg is added */
+  border: 1px solid #C9D6E3;
+  box-shadow: 0 1px 2px rgba(27, 54, 93, 0.08);
+  display: block;
 }
 
 .kicker {
@@ -142,8 +155,10 @@ h2 {
   .header {
     grid-template-columns: 1fr;
     align-items: start;
+    gap: 22px;
     padding: 56px 24px 48px;
   }
+  .avatar { width: 88px; height: 88px; }
   .content { padding: 44px 24px 56px; }
   .about { grid-template-columns: 1fr; gap: 12px; }
   .coming-soon { margin-top: 64px; }

@@ -44,7 +44,29 @@ body {
   text-transform: uppercase;
 }
 
-.intro { padding: 64px 0 8px; }
+.intro {
+  padding: 60px 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.intro-text { min-width: 0; }
+
+/* Soft round portrait with a thin sage ring and a pale ivory gap */
+.avatar {
+  flex: 0 0 auto;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  background: #E6EDE6; /* gentle sage tint, visible until photo.jpg is added */
+  border: 3px solid var(--paper);
+  outline: 1.5px solid #B7C9BB;
+  outline-offset: 2px;
+  display: block;
+}
 
 h1 {
   margin: 0 0 10px;
@@ -135,7 +157,13 @@ footer p { margin: 0; }
 
 @media (max-width: 520px) {
   body { font-size: 17px; }
-  .intro { padding-top: 44px; }
+  .intro {
+    padding-top: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+  .avatar { width: 92px; height: 92px; }
   .about { margin-top: 40px; }
   footer { margin-top: 60px; }
 }

@@ -61,7 +61,29 @@ body {
 
 .bar-right { color: var(--rust); font-size: 12px; }
 
-.hero { padding: 52px 0 40px; }
+.hero {
+  padding: 52px 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text { min-width: 0; }
+
+/* Structured portrait: slightly tall rounded rectangle with a charcoal edge and a small terracotta shadow */
+.avatar {
+  flex: 0 0 auto;
+  width: 150px;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center top;
+  background: #E9E3DB; /* warm stone tint, visible until photo.jpg is added */
+  border: 1.5px solid var(--charcoal);
+  box-shadow: 6px 6px 0 0 #EBCFC6;
+  display: block;
+}
 
 h1 {
   margin: 0 0 18px;
@@ -172,7 +194,13 @@ footer {
 
 @media (max-width: 720px) {
   .frame { padding: 0 22px; }
-  .hero { padding: 56px 0 40px; }
+  .hero {
+    padding: 44px 0 36px;
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 28px;
+  }
+  .avatar { width: 120px; height: 144px; box-shadow: 5px 5px 0 0 #EBCFC6; }
   .about { grid-template-columns: 1fr; gap: 16px; padding-top: 36px; }
   .badge { font-size: 11px; }
   footer { margin-top: 48px; }

@@ -7,7 +7,7 @@ Uses only the Python standard library (nothing to install).
   Step 1 (live empty page with your name):
       python validate_page.py --step 1 --url https://USERNAME.github.io
 
-  Step 2 (single page with About + LinkedIn), local files:
+  Step 2 (single page with About + LinkedIn + your photo), local files:
       python validate_page.py --step 2
       python validate_page.py --step 2 --dir C:/path/to/your/page
 
@@ -28,6 +28,8 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
 MIN_ABOUT_WORDS = 25
+MAX_PHOTO_BYTES = 5 * 1024 * 1024   # 5 MB
+IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".webp", ".gif")
 
 LINKEDIN_RE = re.compile(r"^https://(www\.)?linkedin\.com/in/[^/\s?#]+/?([?#].*)?$", re.I)
 
@@ -112,6 +114,7 @@ class PageParser(HTMLParser):
         self.has_main = False
         self.has_about = False
         self.all_text_nodes = []
+        self.images = []         # <img> attribute dicts
 
     # -- helpers
     def _is_about(self, tag, attrs):
@@ -132,6 +135,8 @@ class PageParser(HTMLParser):
             self.link_tags.append(a)
         if tag == "a" and a.get("href"):
             self.links.append(a["href"].strip())
+        if tag == "img":
+            self.images.append(a)
         if tag == "script" and (a.get("type") or "").lower() == "application/ld+json":
             self._in_jsonld = True
             self._jsonld_buf = []
@@ -166,6 +171,8 @@ class PageParser(HTMLParser):
             self.metas.append(a)
         if tag == "link":
             self.link_tags.append(a)
+        if tag == "img":
+            self.images.append(a)
 
     def handle_endtag(self, tag):
         if tag in VOID_TAGS:
@@ -239,6 +246,18 @@ def fetch(url, timeout=20):
         return e.code, "", url, "HTTP %s" % e.code
     except Exception as e:  # DNS error, no internet, timeout...
         return None, "", url, str(e)
+
+
+def fetch_binary(url, timeout=20):
+    """Like fetch(), but returns the raw bytes (for pictures)."""
+    req = urllib.request.Request(url, headers={"User-Agent": "check-my-page/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, r.read(MAX_PHOTO_BYTES + 1), (r.headers.get("Content-Type") or ""), None
+    except urllib.error.HTTPError as e:
+        return e.code, b"", "", "HTTP %s" % e.code
+    except Exception as e:
+        return None, b"", "", str(e)
 
 
 def normalize_url(url):
@@ -406,6 +425,94 @@ def check_page_content(rep, html, css_exists, css_note=""):
                   'Set "sameAs": ["https://www.linkedin.com/in/your-profile-name"] in the JSON-LD block.')
 
 
+# ------------------------------------------------------------------- photo ---
+
+def looks_like_image(data):
+    return (data[:3] == b"\xff\xd8\xff" or          # JPEG
+            data[:8] == b"\x89PNG\r\n\x1a\n" or    # PNG
+            data[:6] in (b"GIF87a", b"GIF89a") or    # GIF
+            (data[:4] == b"RIFF" and data[8:12] == b"WEBP"))
+
+
+def find_photo_src(html):
+    """Return the src of the local picture the page uses (photo.jpg if present), or None."""
+    try:
+        imgs = parse_html(html).images
+    except Exception:
+        return None
+    local = []
+    for a in imgs:
+        src = (a.get("src") or "").strip()
+        if not src or re.match(r"^(https?:)?//|^data:", src, re.I):
+            continue
+        clean = src.split("?")[0].split("#")[0]
+        if clean.lower().endswith(IMAGE_EXTS):
+            local.append(clean)
+    for s in local:
+        if os.path.basename(s).lower() == "photo.jpg":
+            return s
+    return local[0] if local else None
+
+
+PHOTO_REF_HINT = ('Add your picture to the page with a line like '
+                  '<img src="photo.jpg" alt="Your Name" class="avatar"> '
+                  '(the designs already have this line, so keep it).')
+PHOTO_MISSING_HINT = ("Save a friendly, well-lit photo of yourself, rename it to exactly photo.jpg "
+                      "(not photo.jpg.jpg or Photo.JPG), and put it in the same folder as index.html "
+                      "and style.css. On GitHub: Add file -> Upload files, then Commit changes.")
+
+
+def mb(n):
+    return "%.1f MB" % (n / (1024.0 * 1024.0))
+
+
+def check_photo_local(rep, site_dir, html):
+    src = find_photo_src(html)
+    rep.check(src is not None, "index.html shows your photo (an <img> pointing to photo.jpg)", PHOTO_REF_HINT)
+    name = src or "photo.jpg"
+    path = os.path.normpath(os.path.join(site_dir, name))
+    if not rep.check(os.path.isfile(path), "%s is in the same folder as index.html" % name,
+                     "%s is missing. %s" % (name, PHOTO_MISSING_HINT)):
+        return
+    size = os.path.getsize(path)
+    if not rep.check(size > 0, "%s is not empty" % name,
+                     "%s is empty (0 bytes). Save the photo again and replace the file." % name):
+        return
+    rep.check(size <= MAX_PHOTO_BYTES, "%s is a good size (under 5 MB, it is %s)" % (name, mb(size)),
+              "%s is %s, which is too big for a web page. Make it smaller: open it in the Windows "
+              "Photos app, click the three dots (...) -> Resize, choose a smaller size, and save." % (name, mb(size)))
+    try:
+        with open(path, "rb") as f:
+            head = f.read(16)
+        rep.check(looks_like_image(head), "%s is a real picture file" % name,
+                  "%s does not look like a picture. Open your photo, use Save as / Export and choose JPEG, "
+                  "then rename it to photo.jpg." % name)
+    except Exception as e:
+        rep.check(False, "%s can be opened" % name, str(e))
+
+
+def check_photo_live(rep, page_url, final_url, html):
+    src = find_photo_src(html)
+    rep.check(src is not None, "The live page shows your photo (an <img> pointing to photo.jpg)", PHOTO_REF_HINT)
+    name = src or "photo.jpg"
+    base = final_url if final_url.endswith("/") else final_url + "/"
+    photo_url = urljoin(base, name)
+    status, data, ctype, err = fetch_binary(photo_url)
+    if not rep.check(status == 200, "%s is online at %s (HTTP 200)" % (name, photo_url),
+                     "Got: %s. Upload %s to your USERNAME.github.io repository next to index.html "
+                     "(Add file -> Upload files -> Commit changes), wait 1-2 minutes, and check again. "
+                     "Also check the file name is exactly photo.jpg." % (err or status, name)):
+        return
+    size = len(data)
+    rep.check(size > 0, "The online %s is not empty" % name,
+              "The online %s is empty. Upload the photo again." % name)
+    rep.check(size <= MAX_PHOTO_BYTES, "The online %s is a good size (under 5 MB)" % name,
+              "The online %s is bigger than 5 MB. Upload a smaller version of the photo." % name)
+    if size > 0:
+        rep.check(looks_like_image(data), "The online %s is a real picture file" % name,
+                  "%s online is not a picture (maybe a 'page not found' page). Check the file name and upload it again." % name)
+
+
 def step2(site_dir, url):
     reports = []
     rep = Report("Step 2: your page on this computer (%s)" % site_dir)
@@ -424,6 +531,7 @@ def step2(site_dir, url):
     if css_ok:
         rep.check(linked, "index.html uses style.css",
                   'Add <link rel="stylesheet" href="style.css"> inside <head>.')
+    check_photo_local(rep, site_dir, html)
 
     if url:
         url = normalize_url(url)
@@ -436,6 +544,7 @@ def step2(site_dir, url):
             s2, _, _, _ = fetch(css_url)
             check_page_content(live, body, s2 == 200,
                                "style.css was not found at %s. Upload style.css to the repository too." % css_url)
+            check_photo_live(live, url, final, body)
             try:
                 if parse_html(body).h1_texts and parse_html(html).h1_texts and \
                         parse_html(body).h1_texts[0] != parse_html(html).h1_texts[0]:
@@ -450,7 +559,7 @@ def step2(site_dir, url):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Check your GitHub Pages profile page.")
-    ap.add_argument("--step", type=int, choices=[1, 2], required=True, help="1 = live empty page, 2 = About + LinkedIn page")
+    ap.add_argument("--step", type=int, choices=[1, 2], required=True, help="1 = live empty page, 2 = About + LinkedIn + photo page")
     ap.add_argument("--url", help="your live page, e.g. https://USERNAME.github.io")
     ap.add_argument("--dir", help="folder that contains index.html (default: current folder)")
     args = ap.parse_args(argv)
