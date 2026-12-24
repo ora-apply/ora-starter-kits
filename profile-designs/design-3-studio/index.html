@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YOUR_NAME</title>
+  <meta name="description" content="Personal page of YOUR_NAME.">
+
+  <!-- Open Graph: how the link looks when someone shares it (LinkedIn, WhatsApp, etc.) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="YOUR_NAME">
+  <meta property="og:description" content="Personal page of YOUR_NAME.">
+  <meta property="og:url" content="https://USERNAME.github.io/">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured data for search engines and AI agents.
+       Replace YOUR_NAME, YOUR_LINKEDIN_URL and USERNAME, and write one short line in "description". -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "YOUR_NAME",
+    "url": "https://USERNAME.github.io/",
+    "description": "Write one short line about what you do.",
+    "sameAs": [
+      "YOUR_LINKEDIN_URL"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="frame">
+
+    <header class="bar">
+      <!-- Short metadata badge: your area, and that you're open to collaboration -->
+      <span class="badge">QA &amp; SYSTEMS &middot; OPEN TO COLLABORATION</span>
+      <span class="bar-right" aria-hidden="true">&#9679;</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>YOUR_NAME</h1>
+        <!-- One short line: your role or focus -->
+        <p class="role">Software QA &middot; test automation and careful, readable bug reports</p>
+      </section>
+
+      <hr class="divider">
+
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <div class="about-label">
+          <span class="num">01</span>
+          <h2 id="about-heading">About</h2>
+        </div>
+        <!-- Write this part in your own words. 2-3 sentences is plenty. -->
+        <div class="about-text">
+          <p>
+            I like software that behaves the way people expect, and I'm the person who
+            checks what happens when it doesn't. My background is in quality assurance:
+            writing test cases, finding the edge case nobody thought of, and describing
+            a bug clearly enough that someone else can fix it quickly. Lately I've been
+            learning automated testing with Python, and I enjoy working with teams that
+            care about getting the details right.
+          </p>
+
+          <div class="links">
+            <!-- Replace your-linkedin-handle with your own LinkedIn address -->
+            <a class="btn" href="https://www.linkedin.com/in/your-linkedin-handle" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+              View my LinkedIn
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <!-- Replace with your email -->
+            <a class="email" href="mailto:you@example.com">you@example.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Projects &amp; Test Suites &mdash; coming soon</span>
+      <span class="foot-right">02</span>
+    </footer>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,150 @@
+/* Design 2 - Nordic: crisp white canvas, pale ice-slate band, slate-navy text, steel-blue accent.
+   Change the colours below if you like; everything else follows from them. */
+
+:root {
+  --canvas: #FFFFFF;
+  --band: #F4F7FA;
+  --navy: #18293E;
+  --steel: #2B6CB0;
+  --muted: #5B6B7E;
+  --line: #E1E8EF;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--navy);
+  font-family: "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Pale ice-slate band across the top */
+.band {
+  background: var(--band);
+  border-bottom: 1px solid var(--line);
+}
+
+.header {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 88px 40px 80px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 32px;
+}
+
+.kicker {
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: clamp(40px, 6vw, 64px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.focus {
+  margin: 0;
+  font-size: 19px;
+  color: var(--muted);
+}
+
+.quick-links {
+  display: flex;
+  gap: 10px;
+  padding-bottom: 6px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid #C9D6E3;
+  background: #FFFFFF;
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.pill:hover,
+.pill:focus-visible { border-color: var(--steel); }
+
+.pill-primary {
+  background: var(--steel);
+  border-color: var(--steel);
+  color: #FFFFFF;
+}
+
+.pill-primary:hover,
+.pill-primary:focus-visible {
+  background: #235a94;
+  border-color: #235a94;
+}
+
+.content {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 64px 40px 72px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 24px;
+}
+
+h2 {
+  margin: 4px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+/* subtle left accent bar beside the About paragraph */
+.about p {
+  margin: 0;
+  max-width: 62ch;
+  padding-left: 26px;
+  border-left: 3px solid var(--steel);
+  font-size: 19px;
+  line-height: 1.75;
+}
+
+.coming-soon {
+  margin: 96px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 760px) {
+  .header {
+    grid-template-columns: 1fr;
+    align-items: start;
+    padding: 56px 24px 48px;
+  }
+  .content { padding: 44px 24px 56px; }
+  .about { grid-template-columns: 1fr; gap: 12px; }
+  .coming-soon { margin-top: 64px; }
+}

@@ -1,0 +1,103 @@
+<div dir="rtl" lang="fa">
+
+# راهنمای قدم‌به‌قدم: چطور صفحه‌ات را خودت بررسی کنی ✅
+
+این ابزار کوچک به تو می‌گوید صفحه‌ات آماده است یا هنوز چیزی برای درست کردن دارد.
+لازم نیست چیزی نصب کنی (فقط <span dir="ltr">Python 3</span> که قبلاً نصب کرده‌ای).
+خروجی یک فهرست است: کنار هر مورد یا <span dir="ltr">**PASS**</span> (سبز، یعنی درست است) نوشته شده یا <span dir="ltr">**FIX**</span> (قرمز، یعنی باید درستش کنی).
+زیر هر <span dir="ltr">FIX</span> دقیقاً نوشته شده چه چیزی را عوض کنی.
+
+---
+
+## قدم ۱ — گرفتن فایل‌ها
+
+1. صفحه‌ی مخزن کیت‌های تمرینی را در GitHub باز کن (همان جایی که این راهنما در آن است).
+2. روی دکمه سبز **Code** بزن و بعد **Download ZIP** را انتخاب کن.
+3. روی فایل ZIP راست‌کلیک کن و **Extract All...** را بزن. یک پوشه‌ی جدید ساخته می‌شود.
+4. داخل آن پوشه <span dir="ltr">profile-designs</span> را باز کن. سه طرح می‌بینی:
+   - <span dir="ltr">design-1-editorial</span> (کاغذی، گرم، با تیتر سریف)
+   - <span dir="ltr">design-2-nordic</span> (سفید و آبی، مرتب و دانشگاهی)
+   - <span dir="ltr">design-3-studio</span> (سنگی، زغالی با رنگ آجری)
+5. طرحی را که دوست داری انتخاب کن و دو فایل داخلش (<span dir="ltr">index.html</span> و <span dir="ltr">style.css</span>) را در کامپیوترت نگه دار.
+
+---
+
+## قدم ۲ — بررسی صفحه خالی با اسمت (مرحله اول)
+
+اگر صفحه خالی‌ات را روی <span dir="ltr">https://USERNAME.github.io</span> ساخته‌ای:
+
+1. دو فایل <span dir="ltr">validate_page.py</span> و <span dir="ltr">check_my_page.bat</span> را از پوشه <span dir="ltr">profile-designs/validator</span> در یک پوشه دلخواه کپی کن.
+2. روی <span dir="ltr">check_my_page.bat</span> دوبار کلیک کن.
+3. عدد <span dir="ltr">1</span> را بنویس و Enter بزن.
+4. نام کاربری GitHub خودت را بنویس و Enter بزن.
+5. اگر دیدی <span dir="ltr">All checks passed</span> یعنی صفحه آنلاین است و اسمت در آن هست.
+
+اگر پیام <span dir="ltr">HTTP 404</span> دیدی: یکی دو دقیقه صبر کن و دوباره امتحان کن (GitHub کمی طول می‌کشد تا صفحه را منتشر کند). بعد مطمئن شو اسم مخزن دقیقاً <span dir="ltr">USERNAME.github.io</span> است و مخزن Public است.
+
+---
+
+## قدم ۳ — گذاشتن طرح در مخزن صفحه‌ات
+
+1. وارد مخزن <span dir="ltr">USERNAME.github.io</span> خودت در GitHub شو.
+2. فایل <span dir="ltr">index.html</span> قدیمی را باز کن، روی مداد (**Edit**) بزن، همه محتوا را پاک کن و محتوای <span dir="ltr">index.html</span> طرح جدید را جای آن بچسبان. بعد **Commit changes**.
+3. برای <span dir="ltr">style.css</span>: **Add file → Upload files** را بزن، فایل را بکش و رها کن و **Commit changes**.
+
+---
+
+## قدم ۴ — پر کردن جاهای خالی با اطلاعات خودت
+
+فایل <span dir="ltr">index.html</span> را در GitHub با مداد باز کن و این‌ها را پیدا و عوض کن (با <span dir="ltr">Ctrl + F</span> راحت پیدا می‌شوند):
+
+| چیزی که می‌بینی | چه بنویسی |
+|---|---|
+| <span dir="ltr">YOUR_NAME</span> | اسم خودت (در چند جای فایل تکرار شده) |
+| <span dir="ltr">your-linkedin-handle</span> | قسمت آخر آدرس LinkedIn خودت |
+| <span dir="ltr">YOUR_LINKEDIN_URL</span> | آدرس کامل LinkedIn خودت |
+| <span dir="ltr">USERNAME.github.io</span> | آدرس صفحه خودت |
+| <span dir="ltr">you@example.com</span> | ایمیل خودت (یا کل لینک ایمیل را پاک کن) |
+| <span dir="ltr">Write one short line about what you do.</span> | یک جمله کوتاه درباره خودت |
+
+بعد بخش **About** را با ۲ تا ۳ جمله با کلمات خودت بنویس. لازم نیست عالی باشد؛ طبیعی و صادقانه بهتر است.
+جمله کوتاه زیر اسمت را هم عوض کن تا درباره رشته و علاقه خودت باشد.
+
+---
+
+## قدم ۵ — بررسی صفحه با About و LinkedIn (مرحله دوم)
+
+1. فایل <span dir="ltr">index.html</span> و <span dir="ltr">style.css</span> ویرایش‌شده را از GitHub دانلود کن (یا همان نسخه‌ای را که روی کامپیوترت ویرایش کرده‌ای بردار) و در یک پوشه بگذار.
+2. <span dir="ltr">validate_page.py</span> و <span dir="ltr">check_my_page.bat</span> را **در همان پوشه** کنار <span dir="ltr">index.html</span> کپی کن.
+3. روی <span dir="ltr">check_my_page.bat</span> دوبار کلیک کن.
+4. عدد <span dir="ltr">2</span> را بزن تا فایل‌های روی کامپیوترت بررسی شوند، یا عدد <span dir="ltr">3</span> را بزن تا هم فایل‌ها و هم صفحه آنلاین بررسی شوند (بعد نام کاربری GitHub را هم می‌پرسد).
+5. هر <span dir="ltr">FIX</span> را درست کن، ذخیره کن، و دوباره بررسی کن تا آخر فهرست بنویسد:
+
+</div>
+
+~~~
+All checks passed. Nice work!
+~~~
+
+<div dir="rtl" lang="fa">
+
+---
+
+## اگر پنجره سیاه یک لحظه باز شد و بسته شد
+
+یعنی <span dir="ltr">Python</span> پیدا نشده. از راهنمای نصب Python در پوشه <span dir="ltr">microbiology-amr</span> کمک بگیر و مطمئن شو موقع نصب تیک <span dir="ltr">Add python.exe to PATH</span> را زده‌ای.
+
+## (اختیاری) اجرا از Command Prompt
+
+اگر دوست داری خودت دستور بنویسی، در پوشه صفحه کلید <span dir="ltr">Shift</span> را نگه دار، راست‌کلیک کن و **Open in Terminal** را بزن. بعد:
+
+</div>
+
+~~~
+python validate_page.py --step 2
+python validate_page.py --step 2 --url https://USERNAME.github.io
+python validate_page.py --step 1 --url https://USERNAME.github.io
+~~~
+
+<div dir="rtl" lang="fa">
+
+وقتی همه‌چیز <span dir="ltr">PASS</span> شد، لینک صفحه‌ات را برای بقیه بفرست. قدم بعدی اضافه کردن پروژه‌ها و نمونه کد است. 🌱
+
+</div>
