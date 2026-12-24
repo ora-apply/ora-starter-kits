@@ -25,7 +25,7 @@ echo   Check my page
 echo ============================================
 echo.
 echo   1 = Step 1: my live empty page with my name
-echo   2 = Step 2: my page with About + LinkedIn (files on this computer)
+echo   2 = Step 2: my page with About + LinkedIn + photo + CV (files on this computer)
 echo   3 = Step 2: files on this computer AND my live page
 echo.
 set /p choice="Type 1, 2 or 3 and press Enter: "

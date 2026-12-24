@@ -1,8 +1,8 @@
 # Profile designs: three single-page starters
 
 Three different looks for a personal page. Each one is a single page with your **photo**,
-your name, a short line about your field, an **About** section and a **LinkedIn** link. Later you
-can add a CV and projects underneath; there is already a small "coming soon" line
+your name, a short line about your field, an **About** section, a **LinkedIn** link and a
+**CV** link. Later you can add projects underneath; there is already a small "coming soon" line
 where they will go.
 
 | Folder | Style |
@@ -11,7 +11,7 @@ where they will go.
 | [design-2-nordic/](design-2-nordic/) | Crisp white with a pale blue-grey top band, a softly-rounded square photo, bold sans-serif name, LinkedIn button on the right. Clean and academic. |
 | [design-3-studio/](design-3-studio/) | Warm stone background, charcoal text, terracotta details, a small monospace label and a structured portrait with a charcoal edge. Modern and a bit engineering-minded. |
 
-Each folder has just two files, `index.html` and `style.css`. You add one more file yourself: your photo, named `photo.jpg`. No build tools, works
+Each folder has just two files, `index.html` and `style.css`. You add two more files yourself: your photo, named `photo.jpg`, and your CV, named `cv.pdf`. No build tools, works
 offline, and works on GitHub Pages as it is. Open `index.html` in your browser to see it.
 
 ## How to use one
@@ -27,7 +27,11 @@ offline, and works on GitHub Pages as it is. Open `index.html` in your browser t
 4. Replace the placeholders with your own details: `YOUR_NAME`, `your-linkedin-handle`,
    `YOUR_LINKEDIN_URL`, `USERNAME.github.io` and `you@example.com`.
 5. Rewrite the About paragraph in your own words (2-3 sentences is enough).
-6. Check your page with the validator below.
+6. Add your CV: save it as a PDF named exactly `cv.pdf` and put it in the same folder as
+   `index.html`, `style.css` and `photo.jpg` (GitHub: **Add file -> Upload files**).
+   The **CV** button on the page opens it in a new tab. Use a public-safe version of your CV:
+   leave out your home address, phone number and birth date. Keep it under 10 MB.
+7. Check your page with the validator below.
 
 Every page also has Open Graph tags and a small `schema.org` `Person` block in the
 `<head>`, so search engines and AI tools can read who the page belongs to once you

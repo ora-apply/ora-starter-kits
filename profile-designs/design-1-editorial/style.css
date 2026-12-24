@@ -135,6 +135,28 @@ h2 {
   color: var(--paper);
 }
 
+/* CV: a solid forest-green pill, so it sits quietly next to the outlined LinkedIn button */
+.btn-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-cv:hover,
+.btn-cv:focus-visible {
+  background: var(--sage);
+  border-color: var(--sage);
+}
+
 .email {
   color: var(--sage);
   text-decoration: underline;
@@ -164,6 +186,7 @@ footer p { margin: 0; }
     gap: 22px;
   }
   .avatar { width: 92px; height: 92px; }
+  .links { gap: 16px; }
   .about { margin-top: 40px; }
   footer { margin-top: 60px; }
 }

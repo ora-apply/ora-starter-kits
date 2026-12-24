@@ -89,11 +89,12 @@
 
 ## قدم ۵ — بررسی صفحه با About و LinkedIn (مرحله دوم)
 
-1. فایل <span dir="ltr">index.html</span> و <span dir="ltr">style.css</span> ویرایش‌شده و <span dir="ltr">photo.jpg</span> را از GitHub دانلود کن (یا همان نسخه‌ای را که روی کامپیوترت داری بردار) و هر سه را در یک پوشه بگذار.
+1. فایل <span dir="ltr">index.html</span> و <span dir="ltr">style.css</span> ویرایش‌شده و <span dir="ltr">photo.jpg</span> را از GitHub دانلود کن (یا همان نسخه‌ای را که روی کامپیوترت داری بردار) و هر سه را همراه <span dir="ltr">cv.pdf</span> در یک پوشه بگذار.
 2. <span dir="ltr">validate_page.py</span> و <span dir="ltr">check_my_page.bat</span> را **در همان پوشه** کنار <span dir="ltr">index.html</span> کپی کن.
 3. روی <span dir="ltr">check_my_page.bat</span> دوبار کلیک کن.
 4. عدد <span dir="ltr">2</span> را بزن تا فایل‌های روی کامپیوترت بررسی شوند، یا عدد <span dir="ltr">3</span> را بزن تا هم فایل‌ها و هم صفحه آنلاین بررسی شوند (بعد نام کاربری GitHub را هم می‌پرسد).
 5. بررسی‌کننده حالا عکس را هم چک می‌کند: اینکه <span dir="ltr">index.html</span> به <span dir="ltr">photo.jpg</span> اشاره کند، خود <span dir="ltr">photo.jpg</span> در پوشه باشد (و در گزینه ۳ روی صفحه آنلاین هم باز شود)، خالی نباشد و حجمش کمتر از ۵ مگابایت باشد. اگر <span dir="ltr">photo.jpg</span> پیدا نشد یا خیلی بزرگ بود، زیر <span dir="ltr">FIX</span> نوشته چه کار کنی.
+6. بررسی‌کننده <span dir="ltr">CV</span> را هم چک می‌کند (توضیحش در بخش بعدی آمده). اگر <span dir="ltr">cv.pdf</span> هنوز آماده نیست، اول بخش بعدی را انجام بده.
 6. هر <span dir="ltr">FIX</span> را درست کن، ذخیره کن، و دوباره بررسی کن تا آخر فهرست بنویسد:
 
 </div>
@@ -101,6 +102,33 @@
 ~~~
 All checks passed. Nice work!
 ~~~
+
+
+---
+
+## قدم ۵٫۵ — اضافه کردن <span dir="ltr">CV</span> خودت (<span dir="ltr">cv.pdf</span>) 📄
+
+هر سه طرح یک دکمه **<span dir="ltr">CV</span>** کنار دکمه LinkedIn و ایمیل دارند. وقتی کسی روی آن کلیک کند، فایل <span dir="ltr">cv.pdf</span> تو در یک تب جدید باز می‌شود.
+
+**آماده کردن فایل:**
+1. یک نسخه از <span dir="ltr">CV</span> خودت را که برای سایت عمومی مناسب است بردار (نسخه‌ای که برایت فرستاده شده، یا نسخه‌ای که خودت ویرایش کرده‌ای).
+2. ⚠️ **مهم — حریم خصوصی:** چون این فایل روی اینترنت برای همه قابل دیدن است، **هرگز آدرس خانه یا شماره تلفن شخصی‌ات را در <span dir="ltr">CV</span> سایت نگذار.** تاریخ تولد را هم بهتر است نگذاری. اسم، ایمیل، LinkedIn، شهر، تحصیلات، تجربه و مهارت‌ها کافی است.
+3. در Word فایل را باز کن و از **File → Save As** (یا **Export**) نوع فایل را **PDF** انتخاب کن.
+4. اسم فایل را دقیقاً <span dir="ltr">cv.pdf</span> بگذار (با حروف کوچک، نه <span dir="ltr">CV.PDF</span> و نه <span dir="ltr">cv.pdf.pdf</span>).
+5. حجم فایل باید کمتر از ۱۰ مگابایت باشد.
+
+**گذاشتن <span dir="ltr">cv.pdf</span> در پوشه‌ی <span dir="ltr">USERNAME.github.io</span>:**
+- روی کامپیوتر: <span dir="ltr">cv.pdf</span> را در همان پوشه‌ای بگذار که <span dir="ltr">index.html</span>، <span dir="ltr">style.css</span> و <span dir="ltr">photo.jpg</span> هستند.
+- روی GitHub: وارد مخزن <span dir="ltr">USERNAME.github.io</span> خودت شو، **Add file → Upload files** را بزن، <span dir="ltr">cv.pdf</span> را بکش و رها کن و **Commit changes** را بزن. حالا در همان پوشه باید <span dir="ltr">index.html</span>، <span dir="ltr">style.css</span>، <span dir="ltr">photo.jpg</span> و <span dir="ltr">cv.pdf</span> را کنار هم ببینی.
+- یکی دو دقیقه صبر کن، بعد صفحه را باز کن و روی دکمه **<span dir="ltr">CV</span>** کلیک کن. باید <span dir="ltr">CV</span> تو باز شود.
+
+**بررسی:**
+بررسی‌کننده در گزینه ۲ (فایل‌های روی کامپیوتر) و گزینه ۳ (صفحه آنلاین) این‌ها را چک می‌کند:
+- اینکه <span dir="ltr">index.html</span> به <span dir="ltr">cv.pdf</span> لینک دارد،
+- اینکه <span dir="ltr">cv.pdf</span> در پوشه هست (و در گزینه ۳ روی صفحه آنلاین با <span dir="ltr">HTTP 200</span> باز می‌شود)،
+- اینکه فایل خالی نیست، واقعاً <span dir="ltr">PDF</span> است، و حجمش کمتر از ۱۰ مگابایت است.
+
+اگر <span dir="ltr">FIX</span> دیدی، زیرش نوشته چه کار کنی. اگر بعداً <span dir="ltr">CV</span> را ویرایش کردی، دوباره آن را به صورت <span dir="ltr">PDF</span> با همان اسم <span dir="ltr">cv.pdf</span> ذخیره کن و فایل قبلی را جایگزین کن.
 
 <div dir="rtl" lang="fa">
 

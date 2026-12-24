@@ -7,7 +7,7 @@ Uses only the Python standard library (nothing to install).
   Step 1 (live empty page with your name):
       python validate_page.py --step 1 --url https://USERNAME.github.io
 
-  Step 2 (single page with About + LinkedIn + your photo), local files:
+  Step 2 (single page with About + LinkedIn + your photo + your CV), local files:
       python validate_page.py --step 2
       python validate_page.py --step 2 --dir C:/path/to/your/page
 
@@ -29,6 +29,7 @@ from urllib.parse import urljoin, urlparse
 
 MIN_ABOUT_WORDS = 25
 MAX_PHOTO_BYTES = 5 * 1024 * 1024   # 5 MB
+MAX_CV_BYTES = 10 * 1024 * 1024     # 10 MB
 IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".webp", ".gif")
 
 LINKEDIN_RE = re.compile(r"^https://(www\.)?linkedin\.com/in/[^/\s?#]+/?([?#].*)?$", re.I)
@@ -248,12 +249,12 @@ def fetch(url, timeout=20):
         return None, "", url, str(e)
 
 
-def fetch_binary(url, timeout=20):
-    """Like fetch(), but returns the raw bytes (for pictures)."""
+def fetch_binary(url, timeout=20, limit=MAX_PHOTO_BYTES):
+    """Like fetch(), but returns the raw bytes (for pictures and PDFs)."""
     req = urllib.request.Request(url, headers={"User-Agent": "check-my-page/1.0"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, r.read(MAX_PHOTO_BYTES + 1), (r.headers.get("Content-Type") or ""), None
+            return r.status, r.read(limit + 1), (r.headers.get("Content-Type") or ""), None
     except urllib.error.HTTPError as e:
         return e.code, b"", "", "HTTP %s" % e.code
     except Exception as e:
@@ -513,6 +514,80 @@ def check_photo_live(rep, page_url, final_url, html):
                   "%s online is not a picture (maybe a 'page not found' page). Check the file name and upload it again." % name)
 
 
+# ---------------------------------------------------------------------- cv ---
+
+def find_cv_href(html):
+    """Return the href of the link to cv.pdf on the page, or None."""
+    try:
+        links = parse_html(html).links
+    except Exception:
+        return None
+    local = []
+    for h in links:
+        h = h.strip()
+        if not h or re.match(r"^(https?:)?//|^mailto:|^#", h, re.I):
+            continue
+        clean = h.split("?")[0].split("#")[0]
+        if clean.lower().endswith(".pdf"):
+            local.append(clean)
+    for h in local:
+        if os.path.basename(h).lower() == "cv.pdf":
+            return h
+    return local[0] if local else None
+
+
+CV_REF_HINT = ('Add a CV link to the page, for example '
+               '<a href="cv.pdf" target="_blank" rel="noopener">CV</a> '
+               'next to your LinkedIn button (the designs already have this link, so keep it).')
+CV_MISSING_HINT = ("Put your CV, saved as a PDF and named exactly cv.pdf (not cv.pdf.pdf or CV.PDF), "
+                   "in the same folder as index.html and style.css. On GitHub: open your "
+                   "USERNAME.github.io repository, click Add file -> Upload files, drop cv.pdf in, "
+                   "then Commit changes.")
+
+
+def check_cv_bytes(rep, data, where):
+    size = len(data)
+    rep.check(size > 0, "%s is not empty" % where,
+              "%s is empty (0 bytes). Export your CV as a PDF again and replace the file." % where)
+    if size > 0:
+        rep.check(data[:4] == b"%PDF", "%s is a real PDF file" % where,
+                  "%s does not look like a PDF (maybe a Word file that was renamed, or a 'page not found' page). "
+                  "In Word use File -> Save As (or Export) and choose PDF, then name it cv.pdf." % where)
+    rep.check(size <= MAX_CV_BYTES, "%s is a good size (under 10 MB, it is %s)" % (where, mb(size)),
+              "%s is bigger than 10 MB. Make the PDF smaller (fewer or smaller images) and upload it again." % where)
+
+
+def check_cv_local(rep, site_dir, html):
+    href = find_cv_href(html)
+    rep.check(href is not None, "index.html links to your CV (cv.pdf)", CV_REF_HINT)
+    name = href or "cv.pdf"
+    path = os.path.normpath(os.path.join(site_dir, name))
+    if not rep.check(os.path.isfile(path), "%s is in the same folder as index.html" % name,
+                     "%s is missing. %s" % (name, CV_MISSING_HINT)):
+        return
+    try:
+        with open(path, "rb") as f:
+            data = f.read()
+        check_cv_bytes(rep, data, name)
+    except Exception as e:
+        rep.check(False, "%s can be opened" % name, str(e))
+
+
+def check_cv_live(rep, final_url, html):
+    href = find_cv_href(html)
+    rep.check(href is not None, "The live page links to your CV (cv.pdf)", CV_REF_HINT)
+    name = href or "cv.pdf"
+    base = final_url if final_url.endswith("/") else final_url + "/"
+    cv_url = urljoin(base, name)
+    status, data, ctype, err = fetch_binary(cv_url, limit=MAX_CV_BYTES)
+    if not rep.check(status == 200, "%s is online at %s (HTTP 200)" % (name, cv_url),
+                     "Got: %s. Upload %s to your USERNAME.github.io repository next to index.html "
+                     "(Add file -> Upload files -> Commit changes), wait 1-2 minutes, and check again. "
+                     "Also check the file name is exactly cv.pdf." % (err or status, name)):
+        return
+    check_cv_bytes(rep, data, "The online " + name)
+
+
 def step2(site_dir, url):
     reports = []
     rep = Report("Step 2: your page on this computer (%s)" % site_dir)
@@ -532,6 +607,7 @@ def step2(site_dir, url):
         rep.check(linked, "index.html uses style.css",
                   'Add <link rel="stylesheet" href="style.css"> inside <head>.')
     check_photo_local(rep, site_dir, html)
+    check_cv_local(rep, site_dir, html)
 
     if url:
         url = normalize_url(url)
@@ -545,6 +621,7 @@ def step2(site_dir, url):
             check_page_content(live, body, s2 == 200,
                                "style.css was not found at %s. Upload style.css to the repository too." % css_url)
             check_photo_live(live, url, final, body)
+            check_cv_live(live, final, body)
             try:
                 if parse_html(body).h1_texts and parse_html(html).h1_texts and \
                         parse_html(body).h1_texts[0] != parse_html(html).h1_texts[0]:
@@ -559,7 +636,7 @@ def step2(site_dir, url):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Check your GitHub Pages profile page.")
-    ap.add_argument("--step", type=int, choices=[1, 2], required=True, help="1 = live empty page, 2 = About + LinkedIn + photo page")
+    ap.add_argument("--step", type=int, choices=[1, 2], required=True, help="1 = live empty page, 2 = About + LinkedIn + photo + CV page")
     ap.add_argument("--url", help="your live page, e.g. https://USERNAME.github.io")
     ap.add_argument("--dir", help="folder that contains index.html (default: current folder)")
     args = ap.parse_args(argv)

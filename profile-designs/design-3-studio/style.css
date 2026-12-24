@@ -168,6 +168,37 @@ h2 {
 
 .btn:hover .arrow { color: #FFFFFF; transform: translateX(3px); }
 
+/* CV: outlined charcoal button with a small monospace "PDF" tag */
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11.5px 22px;
+  border: 1.5px solid var(--charcoal);
+  color: var(--charcoal);
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.cv-tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: #EBCFC6;
+  color: var(--rust);
+}
+
+.btn-outline:hover,
+.btn-outline:focus-visible {
+  background: var(--charcoal);
+  color: #FFFFFF;
+}
+
 .email {
   font-family: var(--mono);
   font-size: 15px;
@@ -203,5 +234,6 @@ footer {
   .avatar { width: 120px; height: 144px; box-shadow: 5px 5px 0 0 #EBCFC6; }
   .about { grid-template-columns: 1fr; gap: 16px; padding-top: 36px; }
   .badge { font-size: 11px; }
+  .links { gap: 16px; }
   footer { margin-top: 48px; }
 }
